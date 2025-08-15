@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Xypo - Modern Educational Website
 
 A responsive, modern educational website built with HTML, CSS, and JavaScript. This project showcases a professional online learning platform with a clean design, smooth animations, and mobile-first responsive approach.
@@ -261,3 +262,7 @@ If you have any questions or need help:
 **Happy Coding! 🚀**
 
 *This project demonstrates modern web development practices and responsive design principles. Feel free to use it as a learning resource or starting point for your own projects.*
+=======
+# Modern-education-website
+A responsive, modern educational website built with HTML, CSS, and JavaScript. This project showcases a professional online learning platform with a clean design, smooth animations, and mobile-first responsive approach.
+>>>>>>> f2e2b2e3006352e592e90730319ca9c47b3e575a
