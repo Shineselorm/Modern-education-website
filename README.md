@@ -74,7 +74,7 @@ Xypo/
 ### Installation
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/xypo-education.git
+   git clone [https://github.com/Shineselorm/Modern-education-website.git]
    cd xypo-education
    ```
 
@@ -235,13 +235,6 @@ git push
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 👨‍💻 Author
-
-**Your Name** - [Your GitHub Profile](https://github.com/yourusername)
 
 ## 🙏 Acknowledgments
 
@@ -254,8 +247,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 If you have any questions or need help:
 - Create an issue on GitHub
-- Contact: support@xypo.com
-- Documentation: [Project Wiki](link-to-wiki)
+- Contact: selomshine1@gmail.com
 
 ---
 
